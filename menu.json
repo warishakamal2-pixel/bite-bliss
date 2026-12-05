@@ -1,0 +1,234 @@
+{
+  "menu": [
+    {
+      "id": "dish-01",
+      "name": "Classic Margherita Pizza",
+      "category": "Pizza",
+      "price": 1100,
+      "image": "bite-bliss/images/pizza-margherita.jpg",
+      "desc": "Tomato, mozzarella and garden-fresh basil."
+    },
+    {
+      "id": "dish-02",
+      "name": "Chicken Fajita Pizza",
+      "category": "Pizza",
+      "price": 1350,
+      "image": "bite-bliss/images/pizza-fajita.jpg",
+      "desc": "Spiced chicken, peppers and bubbling cheese."
+    },
+    {
+      "id": "dish-03",
+      "name": "Pepperoni Pizza",
+      "category": "Pizza",
+      "price": 1450,
+      "image": "bite-bliss/images/pizza-pepperoni.jpg",
+      "desc": "A generous layer of pepperoni and mozzarella."
+    },
+    {
+      "id": "dish-04",
+      "name": "Garden Pesto Pizza",
+      "category": "Pizza",
+      "price": 1390,
+      "image": "bite-bliss/images/pizza-pesto.jpg",
+      "desc": "Fresh leafy greens, mozzarella and garden herbs on a crisp crust."
+    },
+    {
+      "id": "dish-05",
+      "name": "Creamy Alfredo Pasta",
+      "category": "Pasta",
+      "price": 950,
+      "image": "bite-bliss/images/pasta-alfredo.jpg",
+      "desc": "Silky parmesan cream sauce and herbs."
+    },
+    {
+      "id": "dish-06",
+      "name": "Spicy Arrabbiata Pasta",
+      "category": "Pasta",
+      "price": 890,
+      "image": "bite-bliss/images/pasta-arrabbiata.jpg",
+      "desc": "Tomato, garlic and a warming chilli kick."
+    },
+    {
+      "id": "dish-07",
+      "name": "Chicken Parmesan Pasta",
+      "category": "Pasta",
+      "price": 1100,
+      "image": "bite-bliss/images/pasta-chicken-parmesan.jpg",
+      "desc": "Tender chicken, parmesan and slow-cooked sauce."
+    },
+    {
+      "id": "dish-08",
+      "name": "Zinger Burger",
+      "category": "Burgers",
+      "price": 650,
+      "image": "bite-bliss/images/burger-zinger.jpg",
+      "desc": "Crispy chicken, fresh lettuce and house sauce."
+    },
+    {
+      "id": "dish-09",
+      "name": "Double Smash Burger",
+      "category": "Burgers",
+      "price": 850,
+      "image": "bite-bliss/images/burger-smash.jpg",
+      "desc": "Two juicy patties with melted cheddar."
+    },
+    {
+      "id": "dish-10",
+      "name": "Classic Cheeseburger",
+      "category": "Burgers",
+      "price": 720,
+      "image": "bite-bliss/images/burger-cheeseburger.jpg",
+      "desc": "Beef, cheddar, pickles and our signature sauce."
+    },
+    {
+      "id": "dish-11",
+      "name": "BBQ Beef Burger",
+      "category": "Burgers",
+      "price": 890,
+      "image": "bite-bliss/images/burger-bbq.jpg",
+      "desc": "Smoky beef burger with crispy onion."
+    },
+    {
+      "id": "dish-12",
+      "name": "Crispy Chicken Wrap",
+      "category": "Wraps",
+      "price": 620,
+      "image": "bite-bliss/images/wrap-chicken.jpg",
+      "desc": "Crunchy chicken, greens and creamy dressing."
+    },
+    {
+      "id": "dish-13",
+      "name": "Grilled Chicken Sandwich",
+      "category": "Sandwiches",
+      "price": 590,
+      "image": "bite-bliss/images/sandwich-chicken.jpg",
+      "desc": "Grilled chicken with crisp greens on toasted bread."
+    },
+    {
+      "id": "dish-14",
+      "name": "Loaded Fries",
+      "category": "Sides",
+      "price": 480,
+      "image": "bite-bliss/images/fries-loaded.jpg",
+      "desc": "Golden fries topped with cheese and house sauce."
+    },
+    {
+      "id": "dish-15",
+      "name": "Masala Fries",
+      "category": "Sides",
+      "price": 350,
+      "image": "bite-bliss/images/fries-masala.jpg",
+      "desc": "Crispy fries tossed in our tangy masala."
+    },
+    {
+      "id": "dish-16",
+      "name": "Crispy Chicken Nuggets",
+      "category": "Sides",
+      "price": 520,
+      "image": "bite-bliss/images/nuggets.jpg",
+      "desc": "Golden, tender bites served with dip."
+    },
+    {
+      "id": "dish-17",
+      "name": "Garlic Bread",
+      "category": "Sides",
+      "price": 390,
+      "image": "bite-bliss/images/garlic-bread.jpg",
+      "desc": "Toasted bread with garlic butter and herbs."
+    },
+    {
+      "id": "dish-18",
+      "name": "Chicken Caesar Salad",
+      "category": "Salads",
+      "price": 690,
+      "image": "bite-bliss/images/salad-caesar.jpg",
+      "desc": "Grilled chicken, parmesan and Caesar dressing."
+    },
+    {
+      "id": "dish-19",
+      "name": "Greek Garden Salad",
+      "category": "Salads",
+      "price": 580,
+      "image": "bite-bliss/images/salad-greek.jpg",
+      "desc": "Garden vegetables, olives and feta."
+    },
+    {
+      "id": "dish-20",
+      "name": "Chicken Tikka Bowl",
+      "category": "Bowls",
+      "price": 780,
+      "image": "bite-bliss/images/bowl-chicken-tikka.jpg",
+      "desc": "Tikka chicken with rice and mint yoghurt."
+    },
+    {
+      "id": "dish-21",
+      "name": "Beef Rice Bowl",
+      "category": "Bowls",
+      "price": 820,
+      "image": "bite-bliss/images/bowl-beef.jpg",
+      "desc": "Seasoned beef, fluffy rice and fresh vegetables."
+    },
+    {
+      "id": "dish-22",
+      "name": "Crispy Chicken Wings",
+      "category": "Sides",
+      "price": 780,
+      "image": "bite-bliss/images/wings-crispy.jpg",
+      "desc": "Crispy wings tossed in your favourite house glaze."
+    },
+    {
+      "id": "dish-23",
+      "name": "Chocolate Shake",
+      "category": "Drinks",
+      "price": 450,
+      "image": "bite-bliss/images/shake-chocolate-fresh.jpg",
+      "desc": "A rich, creamy chocolate milkshake."
+    },
+    {
+      "id": "dish-24",
+      "name": "Strawberry Shake",
+      "category": "Drinks",
+      "price": 450,
+      "image": "bite-bliss/images/shake-strawberry.jpg",
+      "desc": "A cool strawberry shake blended to order."
+    },
+    {
+      "id": "dish-25",
+      "name": "Iced Latte",
+      "category": "Drinks",
+      "price": 380,
+      "image": "bite-bliss/images/latte-iced.jpg",
+      "desc": "Chilled espresso with smooth milk."
+    },
+    {
+      "id": "dish-26",
+      "name": "Fresh Lemonade",
+      "category": "Drinks",
+      "price": 280,
+      "image": "bite-bliss/images/lemonade.jpg",
+      "desc": "Fresh lemon, a little sweetness and lots of ice."
+    },
+    {
+      "id": "dish-27",
+      "name": "Mango Smoothie",
+      "category": "Drinks",
+      "price": 420,
+      "image": "bite-bliss/images/smoothie-mango.jpg",
+      "desc": "A sunny blend of mango and yoghurt."
+    },
+    {
+      "id": "dish-28",
+      "name": "Chocolate Brownie Sundae",
+      "category": "Desserts",
+      "price": 520,
+      "image": "bite-bliss/images/sundae-brownie.jpg",
+      "desc": "Warm chocolate brownie with a scoop of ice cream."
+    }
+  ],
+  "contact": {
+    "phone": "+92 300 1234567",
+    "email": "info@bitebliss.com",
+    "address": "123 Food Street, Karachi, Pakistan",
+    "hours": "Mon - Sun: 11:00 AM - 11:30 PM"
+  }
+}
